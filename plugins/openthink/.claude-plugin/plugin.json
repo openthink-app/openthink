@@ -1,7 +1,7 @@
 {
   "name": "openthink",
-  "version": "0.1.0",
-  "description": "Connect Claude Code to your OpenThink space, with skills for argument maps, testing your thinking and building apps.",
+  "version": "0.1.1",
+  "description": "Connect Claude Code to your OpenThink space, with skills for working in your space, testing your thinking and building apps.",
   "author": {
     "name": "OpenThink",
     "email": "support@openthink.app",
@@ -13,8 +13,6 @@
     "openthink",
     "mcp",
     "notes",
-    "argument-map",
-    "argdown",
     "thinking"
   ],
   "privacyPolicyUrl": "https://openthink.app/privacy"

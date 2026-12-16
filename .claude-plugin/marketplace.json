@@ -6,7 +6,7 @@
     {
       "name": "openthink",
       "source": "./plugins/openthink",
-      "description": "Connect Claude Code to your OpenThink space, with skills for argument maps, testing your thinking and building apps.",
+      "description": "Connect Claude Code to your OpenThink space, with skills for working in your space, testing your thinking and building apps.",
       "category": "productivity",
       "homepage": "https://openthink.app/mcp"
     }

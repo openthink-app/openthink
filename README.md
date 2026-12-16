@@ -12,7 +12,7 @@
   <a href="https://community.openthink.app">Community</a>
 </p>
 
-[OpenThink](https://openthink.app) is one place to work out your ideas: on your own, with your team, and with Claude or ChatGPT. Write pages, map arguments, keep data in tables, draw on whiteboards and build small apps. Everything sits in the same space and opens from a link.
+[OpenThink](https://openthink.app) is one place to work out your ideas: on your own, with your team, and with Claude or ChatGPT. Write pages, keep data in tables, draw on whiteboards and build small apps. Everything sits in the same space and opens from a link.
 
 This repository helps you connect your AI to OpenThink. It has:
 
@@ -56,7 +56,7 @@ Then run `/mcp` in Claude Code to sign in.
 Try one of these first:
 
 - "Summarize my latest page."
-- "Make an argument map: should we hire before we raise?"
+- "Read my hiring plan and tell me what I am missing."
 - "Create a table for my reading list and a page that charts it by month."
 
 There is no tool that deletes a page for good. Your AI can only move pages to the trash, and you can restore them.
@@ -77,11 +77,10 @@ Then run `/mcp` and sign in to OpenThink.
 | Skill | What it does |
 |---|---|
 | [`workspace`](plugins/openthink/skills/workspace/SKILL.md) | Finds, writes and organizes pages, tables and files in your space |
-| [`argument-map`](plugins/openthink/skills/argument-map/SKILL.md) | Turns a decision or debate into a map of reasons and objections |
 | [`test-my-thinking`](plugins/openthink/skills/test-my-thinking/SKILL.md) | Challenges your plan instead of agreeing with it |
 | [`build-app`](plugins/openthink/skills/build-app/SKILL.md) | Builds a small working tool backed by a data table |
 
-Claude picks a skill when your request fits. You can also call one by name, such as `/openthink:argument-map`.
+Claude picks a skill when your request fits. You can also call one by name, such as `/openthink:test-my-thinking`.
 
 Each skill is a folder with a `SKILL.md` file. To use one in another tool that supports skills, copy its folder there and connect the MCP server.
 

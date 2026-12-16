@@ -1,9 +1,8 @@
 # OpenThink for Claude Code
 
-Connects Claude Code to your [OpenThink](https://openthink.app) space through `https://mcp.openthink.app/mcp`, and adds four skills:
+Connects Claude Code to your [OpenThink](https://openthink.app) space through `https://mcp.openthink.app/mcp`, and adds three skills:
 
 - `workspace`: find, write and organize pages, tables and files
-- `argument-map`: turn a decision or debate into a map of reasons and objections
 - `test-my-thinking`: challenge a plan instead of agreeing with it
 - `build-app`: build a small working tool backed by a data table
 
