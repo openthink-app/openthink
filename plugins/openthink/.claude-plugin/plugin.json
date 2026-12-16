@@ -1,6 +1,6 @@
 {
   "name": "openthink",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect Claude Code to your OpenThink space, with skills for working in your space, testing your thinking and building apps.",
   "author": {
     "name": "OpenThink",
@@ -9,6 +9,7 @@
   },
   "homepage": "https://openthink.app/mcp",
   "repository": "https://github.com/openthink-app/openthink",
+  "license": "MIT",
   "keywords": [
     "openthink",
     "mcp",
