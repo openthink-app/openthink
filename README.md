@@ -104,3 +104,7 @@ Read more in the [Help Center](https://help.openthink.app/articles/plugins).
 - An idea for OpenThink: [community.openthink.app](https://community.openthink.app)
 - A mistake in this repository: [open an issue](https://github.com/openthink-app/openthink/issues)
 - A security problem: security@openthink.app. Please do not open a public issue.
+
+## License
+
+Everything in this repository is under the [MIT License](LICENSE). The OpenThink app and the OpenThink name and logo are not covered by it.
