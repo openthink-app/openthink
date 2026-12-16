@@ -1,0 +1,21 @@
+{
+  "name": "openthink",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to your OpenThink space, with skills for argument maps, testing your thinking and building apps.",
+  "author": {
+    "name": "OpenThink",
+    "email": "support@openthink.app",
+    "url": "https://openthink.app"
+  },
+  "homepage": "https://openthink.app/mcp",
+  "repository": "https://github.com/openthink-app/openthink",
+  "keywords": [
+    "openthink",
+    "mcp",
+    "notes",
+    "argument-map",
+    "argdown",
+    "thinking"
+  ],
+  "privacyPolicyUrl": "https://openthink.app/privacy"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "openthink": { "type": "http", "url": "https://mcp.openthink.app/mcp" }
+  }
+}

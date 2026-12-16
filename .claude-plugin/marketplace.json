@@ -1,0 +1,14 @@
+{
+  "name": "openthink",
+  "owner": { "name": "OpenThink", "email": "support@openthink.app" },
+  "metadata": { "description": "OpenThink for Claude Code: the MCP server and skills for thinking with AI." },
+  "plugins": [
+    {
+      "name": "openthink",
+      "source": "./plugins/openthink",
+      "description": "Connect Claude Code to your OpenThink space, with skills for argument maps, testing your thinking and building apps.",
+      "category": "productivity",
+      "homepage": "https://openthink.app/mcp"
+    }
+  ]
+}
