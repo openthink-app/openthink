@@ -31,27 +31,13 @@ https://mcp.openthink.app/mcp
 
 Your AI can read, write and edit your pages, and you see the text appear as it types. It signs in as you, so it only sees what your account can see. It comes with every OpenThink account, including free ones.
 
-**Claude**: open Settings → Connectors → Add custom connector. Name it OpenThink, paste the address, then click Connect and sign in.
+Pick your agent for step-by-step setup:
 
-**Claude Code**: install the [plugin](#claude-code-plugin), or add only the server:
-
-```bash
-claude mcp add --transport http openthink https://mcp.openthink.app/mcp
-```
-
-Then run `/mcp` in Claude Code to sign in.
-
-**Cursor**: add this to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "openthink": { "url": "https://mcp.openthink.app/mcp" }
-  }
-}
-```
-
-**ChatGPT and other clients**: see [openthink.app/mcp](https://openthink.app/mcp).
+| | | |
+|---|---|---|
+| [Claude](docs/agents/claude.md) | [Claude Code](docs/agents/claude-code.md) | [ChatGPT](docs/agents/chatgpt.md) |
+| [Codex](docs/agents/codex.md) | [Cursor](docs/agents/cursor.md) | [Gemini CLI](docs/agents/gemini-cli.md) |
+| [Antigravity](docs/agents/antigravity.md) | [OpenClaw](docs/agents/openclaw.md) | [Another agent](docs/agents/README.md#another-agent) |
 
 Try one of these first:
 
