@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://openthink.app">Website</a> ·
-  <a href="https://help.openthink.app">Help Center</a> ·
+  <a href="https://support.openthink.app">Support</a> ·
   <a href="https://openthink.app/mcp">MCP</a> ·
   <a href="https://openthink.app/blog">Blog</a> ·
   <a href="https://community.openthink.app">Community</a>
@@ -19,6 +19,7 @@ This repository helps you connect your AI to OpenThink. It has:
 - [**MCP server**](#mcp-server): how to connect Claude, ChatGPT, Cursor and others
 - [**Claude Code plugin**](#claude-code-plugin): the MCP server and the skills in one install
 - [**Skills**](#skills): ready-made ways of working for your AI
+- [**3D CLI**](#3d-cli): 3D modeling in your terminal, for you and your AI
 - [**OpenThink plugins**](#openthink-plugins): Tasks, Calendar, Clock and more inside your pages
 
 The source code of the OpenThink app is not in this repository.
@@ -84,6 +85,49 @@ Claude picks a skill when your request fits. You can also call one by name, such
 
 Each skill is a folder with a `SKILL.md` file. To use one in another tool that supports skills, copy its folder there and connect the MCP server.
 
+## 3D CLI
+
+`openthink-3d` turns a few lines of text into a 3D part, checks that it fits and exports it for 3D printing. It works offline and needs no account.
+
+<p align="center">
+  <a href="https://openthink.app/cli/3d"><img src="assets/openthink-3d.webp" alt="A phone stand modeled with openthink-3d" width="560"></a>
+</p>
+
+**Mac and Linux**
+
+```bash
+curl -fsSL https://openthink.app/cli/install-3d.sh | sh
+```
+
+**Windows** (preview), in PowerShell
+
+```powershell
+irm https://openthink.app/cli/install-3d.ps1 | iex
+```
+
+Write a part, check it and export it:
+
+```bash
+openthink-3d edit plate.3d --new -e '
+wide = slider(40, 120, 1, 80)
+part = box(wide, 40, 5, round=4, edges=side) | cut(cyl(2.2, 5) | grid(2, 2, wide - 12, 28))
+fits = check(width(part) < 100)'
+
+openthink-3d problems plate.3d
+openthink-3d export plate.3d -o plate.stl
+```
+
+Change a number with `openthink-3d edit plate.3d -e 'set wide 95'` and the whole part follows. When a check says No, `problems` names the line and ends with exit code 3, so an AI agent knows what to fix.
+
+To let your agent do the modeling, paste this:
+
+```
+Use openthink-3d to model a wall hook for a 20 mm rail, and export it as hook.stl.
+Run "openthink-3d commands" first to learn the language, and "openthink-3d problems hook.3d" after each change.
+```
+
+Downloads, samples and every command: [openthink.app/cli/3d](https://openthink.app/cli/3d). The source code of `openthink-3d` is not in this repository.
+
 ## OpenThink plugins
 
 These run inside OpenThink. Turn them on at [openthink.app/plugins](https://openthink.app/plugins).
@@ -96,7 +140,7 @@ These run inside OpenThink. Turn them on at [openthink.app/plugins](https://open
 | YouTube | Videos that start at any second, with timestamp links |
 | Math | Interactive geometry drawings and exercise cards |
 
-Read more in the [Help Center](https://help.openthink.app/articles/plugins).
+Read more in the [plugins guide](https://support.openthink.app/articles/plugins).
 
 ## Help and feedback
 
